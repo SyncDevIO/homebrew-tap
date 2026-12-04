@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>supersample</id>
+    <version>1.0.3</version>
+    <packageSourceUrl>https://github.com/SyncDevIO/homebrew-tap/tree/main/chocolatey/supersample</packageSourceUrl>
+    <owners>syncaudio</owners>
+    <title>SuperSample</title>
+    <authors>Sync Audio</authors>
+    <projectUrl>https://supersampleapp.com/</projectUrl>
+    <iconUrl>https://downloads.supersample.dev/assets/supersample-icon.png</iconUrl>
+    <copyright>(c) Sync Audio</copyright>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>supersample audio sample preview music-production varispeed midi tray</tags>
+    <summary>Preview the audio file selected in Explorer by pressing Space.</summary>
+    <description><![CDATA[SuperSample is a tray application that previews the audio file selected in Explorer when you press Space, and hides it on the next press.
+
+The preview plays through a live voice chain with varispeed, pitch, time and volume controls. It can loop a region of the waveform, follow the selection as it changes, step through the folder, export the loop region, record the output, and play the file chromatically from MIDI or the computer keyboard.
+
+SuperSample is free to use, with Pro features available through a license from [supersampleapp.com](https://supersampleapp.com/).
+]]></description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
