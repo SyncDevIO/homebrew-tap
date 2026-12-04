@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>supersample</id>
-    <version>1.0.3</version>
+    <version>1.0.4</version>
     <packageSourceUrl>https://github.com/SyncDevIO/homebrew-tap/tree/main/chocolatey/supersample</packageSourceUrl>
     <owners>syncaudio</owners>
     <title>SuperSample</title>
