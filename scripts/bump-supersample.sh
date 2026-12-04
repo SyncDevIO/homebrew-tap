@@ -37,12 +37,12 @@ perl -pi -e '
   s|^(\s*checksum64\s*=\s*)\x27[^\x27]*\x27|$1\x27$ENV{windows_sha}\x27|;
 ' "$root/chocolatey/supersample/tools/chocolateyInstall.ps1"
 
-perl -pi -e 's/^PackageVersion: .*/PackageVersion: $ENV{version}/' "$root"/winget/*.yaml
+perl -pi -e 's/^PackageVersion: .*/PackageVersion: $ENV{version}/' "$root"/winget/SyncAudio.SuperSample/*.yaml
 perl -pi -e '
   s/^ReleaseDate: .*/ReleaseDate: $ENV{release_date}/;
   s|^(\s*InstallerUrl: ).*|$1$ENV{windows_url}|;
   s/^(\s*InstallerSha256: ).*/$1$ENV{windows_sha_upper}/;
-' "$root/winget/SyncAudio.SuperSample.installer.yaml"
+' "$root/winget/SyncAudio.SuperSample/SyncAudio.SuperSample.installer.yaml"
 
 for expected in \
   "Casks/supersample.rb:version \"$version\"" \
@@ -50,10 +50,10 @@ for expected in \
   "chocolatey/supersample/supersample.nuspec:<version>$version</version>" \
   "chocolatey/supersample/tools/chocolateyInstall.ps1:$windows_url" \
   "chocolatey/supersample/tools/chocolateyInstall.ps1:$windows_sha" \
-  "winget/SyncAudio.SuperSample.yaml:PackageVersion: $version" \
-  "winget/SyncAudio.SuperSample.locale.en-US.yaml:PackageVersion: $version" \
-  "winget/SyncAudio.SuperSample.installer.yaml:InstallerUrl: $windows_url" \
-  "winget/SyncAudio.SuperSample.installer.yaml:InstallerSha256: $windows_sha_upper"; do
+  "winget/SyncAudio.SuperSample/SyncAudio.SuperSample.yaml:PackageVersion: $version" \
+  "winget/SyncAudio.SuperSample/SyncAudio.SuperSample.locale.en-US.yaml:PackageVersion: $version" \
+  "winget/SyncAudio.SuperSample/SyncAudio.SuperSample.installer.yaml:InstallerUrl: $windows_url" \
+  "winget/SyncAudio.SuperSample/SyncAudio.SuperSample.installer.yaml:InstallerSha256: $windows_sha_upper"; do
   file=${expected%%:*}
   grep -qF -- "${expected#*:}" "$root/$file" || { echo "$file was not updated to ${expected#*:}" >&2; exit 1; }
 done
