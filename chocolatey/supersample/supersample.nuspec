@@ -6,7 +6,7 @@
     <packageSourceUrl>https://github.com/SyncDevIO/homebrew-tap/tree/main/chocolatey/supersample</packageSourceUrl>
     <owners>syncaudio</owners>
     <title>SuperSample</title>
-    <authors>Sync Audio</authors>
+    <authors>Sync Audio LLC</authors>
     <projectUrl>https://supersampleapp.com/</projectUrl>
     <iconUrl>https://downloads.supersample.dev/assets/supersample-icon.png</iconUrl>
     <copyright>(c) Sync Audio</copyright>
