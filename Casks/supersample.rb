@@ -1,6 +1,6 @@
 cask "supersample" do
-  version "1.0.4"
-  sha256 "d4b90ea0f8955d6b18197773174e7dad38f1d843cf50cdc7f481547af7ba0609"
+  version "1.0.5"
+  sha256 "e286206294207bf4bb984117725ebee48f9c2538204138f9f224e7c0a391a451"
 
   url "https://downloads.supersample.dev/#{version}/SuperSample-#{version.dots_to_hyphens}-MacOS.pkg"
   name "SuperSample"

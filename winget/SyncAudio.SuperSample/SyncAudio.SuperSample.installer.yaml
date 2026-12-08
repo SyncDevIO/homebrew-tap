@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
 
 PackageIdentifier: SyncAudio.SuperSample
-PackageVersion: 1.0.4
+PackageVersion: 1.0.5
 Platform:
 - Windows.Desktop
 InstallerType: inno
@@ -13,10 +13,10 @@ InstallModes:
 UpgradeBehavior: install
 ElevationRequirement: elevatesSelf
 ProductCode: SuperSample_is1
-ReleaseDate: 2026-12-04
+ReleaseDate: 2026-12-08
 Installers:
 - Architecture: x64
-  InstallerUrl: https://downloads.supersample.dev/1.0.4/SuperSample-1-0-4-Windows.exe
-  InstallerSha256: 44905957FBADCF5542884921AA9D6179199E17E625DED7276A1AEF4F34A48752
+  InstallerUrl: https://downloads.supersample.dev/1.0.5/SuperSample-1-0-5-Windows.exe
+  InstallerSha256: 74AAAAE4FA097F40147C45FE3F3D5B8202A8BF9ED2909A0EBA119CC8C9538B6B
 ManifestType: installer
 ManifestVersion: 1.9.0
